@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/back"
+    android:id="@+id/groupchatlayout"
+    tools:context="com.example.injarapu.projectapp1.GroupChatActivity">
+
+    <ListView
+        android:id="@+id/gcmsgview"
+        android:layout_width="fill_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="5dp"
+
+        android:divider="@color/colorPrimary"
+        android:stackFromBottom="true"
+        android:transcriptMode="alwaysScroll">
+
+    </ListView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingLeft="5dp"
+            android:id="@+id/sendmsglayout"
+            android:paddingRight="3dp"
+            android:paddingBottom="5dp"
+            android:paddingTop="2dp"
+
+            android:weightSum="3">
+            <EditText
+                android:id="@+id/edgc"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Type a message"
+                android:paddingLeft="7dp"
+
+                android:maxLength="300"
+                android:maxLines="3"
+                android:layout_weight="2"
+                android:background="@drawable/background_wight"
+                />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:paddingLeft="3dp"
+                android:layout_height="wrap_content">
+
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btngcsend"
+                android:layout_weight="1"
+                android:src="@drawable/ic_action_send"
+
+                android:paddingRight="20dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:paddingLeft="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/send_layout"
+
+
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:id="@+id/cantsendlayout"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="match_parent"
+                android:textSize="16dp"
+                android:gravity="center"
+                android:paddingBottom="2dp"
+                android:paddingTop="3dp"
+                android:text="@string/chat_cant_send1"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:textSize="16dp"
+                android:gravity="center"
+                android:paddingTop="2dp"
+                android:paddingBottom="5dp"
+                android:text="@string/chat_cant_send2"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</LinearLayout>

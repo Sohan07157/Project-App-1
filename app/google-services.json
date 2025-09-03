@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "252333825194",
+    "firebase_url": "https://clg-project-cc74a.firebaseio.com",
+    "project_id": "clg-project-cc74a",
+    "storage_bucket": "clg-project-cc74a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252333825194:android:f4ee9ead7fe7bb81",
+        "android_client_info": {
+          "package_name": "com.example.injarapu.projectapp1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "252333825194-p8hvnt9icqrhej0qj95dl8tla753e9g8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.injarapu.projectapp1",
+            "certificate_hash": "4e923c1a18c280b140b5e2a7d7293e162ec97939"
+          }
+        },
+        {
+          "client_id": "252333825194-cls1veuip5okkfhu0ddk53b2j6spbs6v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOsGqFahCfwEHL5dIZvXZKqglsFXJfLmE"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "252333825194-cls1veuip5okkfhu0ddk53b2j6spbs6v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

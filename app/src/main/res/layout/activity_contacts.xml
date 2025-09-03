@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/contactslayout"
+    tools:context="com.example.injarapu.projectapp1.ContactsActivity">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="match_parent">
+        <ProgressBar
+
+            android:id="@+id/mypbar"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="match_parent"
+
+            android:layout_centerInParent="true"
+            android:layout_height="match_parent" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:orientation="vertical"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:text="Registered contacts"
+                    android:id="@+id/txtreg"
+                    android:layout_height="wrap_content" />
+
+                <ListView
+
+                    android:layout_width="match_parent"
+
+                    android:divider="#555555"
+                    android:layout_height="match_parent"
+                    android:id="@+id/lstcontactRegistered">
+
+
+                </ListView>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:text=" these contacts are not Registered"
+                    android:id="@+id/txtnotreg"
+                    android:layout_height="wrap_content" />
+
+
+                <ListView
+
+
+                    android:layout_width="match_parent"
+
+                    android:divider="#555555"
+                    android:layout_height="match_parent"
+
+                    android:id="@+id/lstcontactnotRegistered">
+
+
+                </ListView>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+
+    </LinearLayout>
+
+</LinearLayout>

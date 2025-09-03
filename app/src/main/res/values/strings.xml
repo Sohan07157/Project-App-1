@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Family Safe</string>
+    <string name="title_activity_gps">GpsActivity</string>
+    <string name="title_activity_maps">Map</string>
+    <string name="title_activity_demo_maps">Map</string>
+
+    <string name="chat_cant_send1">you cant send message to this group because</string>
+    <string name="chat_cant_send2">you are no longer a participant</string>
+    <string name="Error_msg_If_True">The Number is  registred</string>
+    <string name="Error_msg_If_False">The Number is not registred</string>
+    <string name="Service_Broadcast_Action">com.example.injarapu.projectapp1.Broadcast</string>
+    <string name="title_activity_single_location_maps">Map</string>
+    <string name="title_activity_group_maps">Map</string>
+</resources>

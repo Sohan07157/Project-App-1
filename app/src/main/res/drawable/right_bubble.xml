@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:right="0dp"
+        >
+
+        <rotate
+            android:pivotX="100%"
+            android:pivotY="100%"
+            android:fromDegrees="-60"
+            android:toDegrees="0">
+
+
+            <shape android:shape="rectangle">
+
+
+                <solid android:color="@color/colorlightgreen"></solid>
+                <corners
+                    android:bottomLeftRadius="30dp">
+
+                </corners>
+            </shape>
+        </rotate>
+
+    </item>
+
+
+    <item android:right="5dp">
+        <shape android:shape="rectangle">
+            <corners android:topLeftRadius="20dp"
+                android:topRightRadius="15dp"
+                android:bottomRightRadius="25dp"
+                android:bottomLeftRadius="20dp"/>
+            <padding android:right="18dp"
+                android:left="10dp"
+                android:top="2dp"
+                android:bottom="2dp"></padding>
+
+            <solid
+                android:color="@color/colorlightgreen"></solid>
+        </shape>
+    </item>
+</layer-list>
